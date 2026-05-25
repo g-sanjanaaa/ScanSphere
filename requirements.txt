@@ -1,0 +1,11 @@
+ultralytics
+transformers
+torch
+torchvision
+opencv-python
+pyttsx3
+Pillow
+numpy
+streamlit
+streamlit-webrtc
+Twilio
